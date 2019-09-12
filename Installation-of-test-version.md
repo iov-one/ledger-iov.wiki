@@ -8,7 +8,7 @@ We recommend dedicated testing devices.
 
 1. You run some kind of UNIX-like environment
 2. Python3 installed (check via `python3 --version`)
-3. Mac only: XCode command line tools are installed (`xcode-select --install`)
+3. Mac only: XCode (https://apps.apple.com/us/app/xcode/id497799835) and XCode command line tools (`xcode-select --install`) are installed
 
 ## Download
 
