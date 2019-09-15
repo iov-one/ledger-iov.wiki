@@ -7,8 +7,17 @@ We recommend dedicated testing devices.
 ## Prerequisites
 
 1. You run some kind of UNIX-like environment
-2. Python3 installed (check via `python3 --version`)
-3. Mac only: XCode (https://apps.apple.com/us/app/xcode/id497799835) and XCode command line tools (`xcode-select --install`) are installed
+2. Python3 and venv module installed (check via `python3 --version`, `python3 -m venv --help`)
+3. A C compiler
+
+**Debian/Ubuntu**
+
+1. `sudo apt install build-essential python3-dev python3-venv libusb-1.0-0-dev libudev-dev`
+
+**macOS**
+
+1. Mac only: XCode (https://apps.apple.com/us/app/xcode/id497799835)
+2. XCode command line tools (`xcode-select --install`) are installed
 
 ## Download
 
