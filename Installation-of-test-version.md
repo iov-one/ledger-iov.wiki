@@ -14,6 +14,9 @@ We recommend dedicated testing devices.
 
 1. Ensure to add [Universe](https://help.ubuntu.com/community/Repositories/Ubuntu) to your apt repositories
 2. `sudo apt install build-essential python3-dev python3-venv libusb-1.0-0-dev libudev-dev`
+3. `wget https://raw.githubusercontent.com/LedgerHQ/udev-rules/master/20-hw1.rules`
+4. `sudo mv 20-hw1.rules /etc/udev/rules.d/20-hw1.rules`
+5. `sudo udevadm trigger && sudo udevadm control --reload-rules`
 
 **macOS**
 
