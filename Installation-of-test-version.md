@@ -12,7 +12,8 @@ We recommend dedicated testing devices.
 
 **Debian/Ubuntu**
 
-1. `sudo apt install build-essential python3-dev python3-venv libusb-1.0-0-dev libudev-dev`
+1. Ensure to add [Universe](https://help.ubuntu.com/community/Repositories/Ubuntu) to your apt repositories
+2. `sudo apt install build-essential python3-dev python3-venv libusb-1.0-0-dev libudev-dev`
 
 **macOS**
 
